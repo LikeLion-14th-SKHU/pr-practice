@@ -1,0 +1,42 @@
+깃
+소스관리를 위한 버전관리 시스템
+본인 컴 내에서만(로컬)
+
+깃허브
+깃을 사용하는 프로젝트를 지원하는 웹 기반 호스팅
+
+깃 repository
+push(올릴때) pull(다운로드)
+
+add commit push
+
+add commit은 푸쉬 위한 사전 준비
+add 묶어서 대기
+
+commit 꼬리표 달아서 '저장'
+
+브랜치(독립된 환경)
+각자 이름 이니셜 등
+기능1
+기능2
+develop
+main
+
+파일(과제) 올릴 때
+git add
+git commit
+git push
+
+git init
+
+git branch -M main -> 브랜치명을 main으로 바꿔줌.
+구버전의 경우 master로 되어있어서 main으로 바꿔야함.
+
+fork 타인 소유의 프로젝트를 
+
+clone 깃허브의 프로젝트를 내 로컬로 복제.
+
+pull request 타 사용자가 작성한 저장소에서 변경을 요청하는 것.
+
+로컬 디스크에 있는 git, 장진혁은 git 실습하면ㅅ 만듦
+바탕화면에 있는 pr-practice의 JJH 폴더가
